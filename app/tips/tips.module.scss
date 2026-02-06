@@ -1,0 +1,42 @@
+@use "../scss/variables" as *;
+@use "../scss/mixins" as *;
+
+// Tips page specific styles
+.pricesSection {
+  padding-top: 0;
+  padding-bottom: 40px;
+}
+
+.pricesSectionHeader {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.pricesImgCar {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.carImageWrapper {
+  margin: 0 auto;
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.tipsLogo {
+  margin-bottom: 30px;
+}
+
+.pricesSectionTitle {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.statisticItems {
+  margin-bottom: 40px;
+}
+
+// Override infoCards padding for tips page only
+// Global styles moved to globals-custom.css for static export compatibility

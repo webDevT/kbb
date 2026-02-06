@@ -1,0 +1,38 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+.vehicleItem {
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+  }
+  p {
+    margin-bottom: 1rem;
+  }
+}
+
+.title {
+  margin-bottom: 10px;
+  min-height: 54px;
+  line-height: 1.2rem;
+  font-size: 14px; // Original size from .h4
+  text-transform: uppercase; // Original style from .h4
+  font-weight: 700;
+}
+
+.center {
+  text-align: center;
+}
+
+.lightBlue {
+  color: #0d7ac4; // $light-blue from original
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 0;
+  color: #0b0d17;
+}

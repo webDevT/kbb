@@ -1,0 +1,22 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+.contentSection {
+  margin-bottom: 2rem;
+  
+  &.hero {
+    margin-bottom: 3rem;
+  }
+  
+  &.content {
+    margin-bottom: 1.5rem;
+  }
+  
+  &.grid {
+    margin-bottom: 2.5rem;
+  }
+  
+  &.image {
+    margin: 2rem 0;
+  }
+}

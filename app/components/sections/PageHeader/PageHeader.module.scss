@@ -1,0 +1,40 @@
+@use "../../scss/variables" as *;
+@use "../../scss/mixins" as *;
+
+// PageHeader component styles
+.pageHeader {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.pageHeaderTitle {
+  margin-bottom: 20px;
+}
+
+.pageHeaderSubtitle {
+  margin-bottom: 30px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pageHeaderVideo {
+  margin: 20px 0;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+// Responsive styles
+@media only screen and (max-width: 768px) {
+  .pageHeader {
+    margin-bottom: 30px;
+  }
+  
+  .pageHeaderSubtitle {
+    margin-bottom: 20px;
+  }
+}

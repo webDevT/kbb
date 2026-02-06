@@ -1,0 +1,81 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+// PricingProcess component styles
+.pricingProcess {
+  padding-bottom: 100px;
+}
+
+.pricingProcessHeader {
+  padding-bottom: 40px;
+}
+
+.pricingProcessImgCar {
+  display: block;
+  margin: 0 auto;
+  max-width: 50%;
+  height: auto;
+}
+
+.pricingProcessTitle {
+  margin-bottom: 10px;
+}
+
+.pricingProcessSubtitle {
+  width: 526px;
+  margin: 0 auto;
+  max-width: 100%;
+  font-size: 20px;
+  font-weight: 300;
+  color: #1362a4;
+}
+
+.showroomIpadWrapper {
+  display: block;
+  max-width: 100%;
+  text-align: center;
+}
+
+.showroomIpad {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-left: 40px;
+  margin-right: auto;
+}
+
+// Tablet styles
+@media only screen and (max-width: 992px) {
+  .pricingProcessSubtitle {
+    width: 80%;
+    font-size: 19px;
+  }
+  .showroomIpadWrapper {
+    margin-top: 30px;
+    display: block;
+  }
+  .showroomIpadWrapper img {
+    margin-left: 0;
+  }
+}
+
+// Mobile styles
+@media only screen and (max-width: 768px) {
+  .pricingProcess {
+    padding-bottom: 50px;
+  }
+
+  .pricingProcessHeader {
+    padding-bottom: 0px;
+  }
+
+  .pricingProcessImgCar {
+    max-width: 80%;
+  }
+
+  .pricingProcessSubtitle {
+    width: 90%;
+    font-size: 18px;
+    padding: 0px 20px 24px;
+  }
+}

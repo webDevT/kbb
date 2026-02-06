@@ -1,0 +1,32 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+// InfoCard component styles
+.infoCard {
+  margin-bottom: 20px;
+  text-align: left;
+  max-width: 90%;
+}
+  
+.numberImg {
+    margin-bottom: 10px;
+  }
+  
+.centered {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+// List styles
+.infoCard ul {
+  margin: 0;
+  padding-left: 20px;
+  list-style: disc;
+    
+    li {
+      margin-bottom: 8px;
+    line-height: 1.6;
+    list-style: disc;
+  }
+}

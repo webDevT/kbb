@@ -1,0 +1,388 @@
+// Header component styles
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+//start header style
+.header {
+    position: fixed;
+    width: 100%;
+    -webkit-transition: all 0.5s;
+    transition: all 0.5s;
+    z-index: 999;
+  }
+  .header :global(.container-fluid) {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+  .logo img {
+    width: 78.57px;
+    height: auto;
+    -webkit-transition: all 0.5s;
+    transition: all 0.5s;
+  }
+  .headerMenu ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .headerMenu li {
+    margin-left: 40px;
+  }
+  .headerMenu li:last-child {
+    border: none;
+    display: none;
+  }
+  .headerMenu li:last-child .headerMenuLink:after {
+    display: none;
+  }
+  .headerMenuLink {
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+  }
+  .header.sticky .headerMenuLink:hover {
+    color:#212121;
+  }
+  .headerMenuLink:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background: #fff;
+    -webkit-transition: all 0.15s ease-out;
+    transition: all 0.15s ease-out;
+  }
+  .headerWhite .headerMenuLink.active:after {
+    width: 100%;
+    background: $blue;
+  }
+  .headerMenuLink.active:after {
+    width: 100%;
+  }
+ 
+  .headerMenuLink:hover:after {
+    width: 100%;
+  }
+  .headerMenu li:last-child .headerMenuLink {
+    border: none;
+  }
+  .searchBtn svg {
+    fill: #fff;
+  }
+  .header:global(.sticky) {
+    background: #fff;
+  }
+  .header:global(.sticky) .headerMenuLink {
+    color: #212121;
+  }
+  .header:global(.sticky) .headerMenuLink:after {
+    background: $blue;
+  }
+  .header:global(.sticky) .searchBtn svg {
+    fill: #212121;
+  }
+  .header:global(.sticky) .logo img {
+    width: 44px;
+  }
+  .btnMenu {
+    display: none; // Hidden by default, shown in mobile media query
+    
+    // Blue variant for non-home pages
+    &:global(.btn-menu--blue) svg {
+      fill: $blue;
+    }
+  }
+  .closeMenu {
+    display: none;
+  }
+  .searchModal {
+    background: rgba(0, 0, 0, 0.94);
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    color: #fff !important;
+    text-align: center;
+    display: none;
+    z-index: 99999;
+    top: 0;
+    left: 0;
+  }
+  .searchModalContent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translateX(-50%) translateY(-50%);
+    -ms-transform: translateX(-50%) translateY(-50%);
+    transform: translateX(-50%) translateY(-50%);
+    width: 800px;
+    max-width: 90%;
+  }
+  .searchModalContent form {
+    position: relative;
+  }
+  .videoModal .searchModalContent {
+    width: 60vw;
+  }
+  .videoModal .searchModalContent iframe {
+    width: 100%;
+    height: 34vw;
+  }
+  .searchModalTitle {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+  }
+  .searchInput {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0);
+    -webkit-box-shadow: 0 3px 0 0 hsla(0, 0%, 100%, 0.1);
+    box-shadow: 0 3px 0 0 hsla(0, 0%, 100%, 0.1);
+    border: 0;
+    text-align: center;
+    font-size: 35px;
+    padding: 20px;
+    color: #fff !important;
+    text-align: center;
+    outline: none;
+  }
+  .searchInputButton {
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+  }
+  .searchInputButton svg {
+    fill: hsla(0, 0%, 100%, 0.2);
+    width: 23px;
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+  }
+  .searchInputButton:hover svg {
+    fill: hsla(0, 0%, 100%, 0.4);
+  }
+  .closeModal {
+    width: 26px;
+    cursor: pointer;
+    top: 5vw;
+    right: 5vw;
+    position: absolute;
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+  }
+  .closeModal:hover {
+    -webkit-transform: rotate(90deg);
+    -ms-transform: rotate(90deg);
+    transform: rotate(90deg);
+  }
+  .headerWhite .headerMenuLink {
+    color: #282828 !important;
+  }
+  .headerWhite .headerMenuLink:hover {
+    color: #282828 !important;
+  }
+  .headerWhite .headerMenuLink:hover:after {
+    background: $blue;
+  }
+  .headerWhite .headerMenuLink.active {
+    color: #282828 !important;
+  }
+  .headerWhite .searchBtn svg {
+    fill: #282828;
+  }
+  //end header modal
+
+  // Mobile styles
+  @media only screen and (max-width: 992px) {
+    .btnMenu {
+      display: flex;
+    }
+    
+    .logo img {
+      width: 52px;
+    }
+    
+    .header:global(.sticky) .logo img {
+      width: 30px;
+    }
+    
+    .headerMenu ul {
+      transition: all 0.3s;
+      background: #fff;
+      position: absolute;
+      width: 100%;
+      top: 0px;
+      left: 0;
+      height: 100vh;
+      flex-direction: column;
+      transform: translateX(100vw);
+      padding-top: 100px;
+      align-items: flex-start;
+      
+      li {
+        margin-left: 0;
+        width: 88vw;
+        margin: 0 auto;
+        border-bottom: 1px dotted #c1c1c1;
+      }
+    }
+    
+    .headerMenuLink {
+      justify-content: flex-start;
+      padding: 28px 0;
+      font-size: 17px;
+      color: #62677a;
+      text-transform: capitalize;
+      
+      &:after {
+        display: none;
+      }
+    }
+    // Mobile menu button
+    .btnMenu {
+      display: flex;
+      cursor: pointer;
+      width: 40px;
+      height: 40px;
+      justify-content: flex-end;
+      align-items: center;
+      
+      svg {
+        fill: #fff;
+      }
+      
+      &:global(.btn-menu--blue) svg {
+        fill: $blue;
+      }
+    }
+    
+    // Logo adjustments for mobile
+    .logo img {
+      width: 52px;
+    }
+    
+    // Sticky header adjustments
+    .header:global(.sticky) .btnMenu svg {
+      fill: $blue;
+    }
+    
+    .header:global(.sticky) .logo img {
+      width: 30px;
+    }
+    
+    .header:global(.active):global(.sticky) .logo img {
+      width: 52px;
+    }
+    
+    // Close menu button
+    .closeMenu {
+      width: 40px;
+      height: 40px;
+      background: $blue;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      z-index: 9999;
+      position: absolute;
+      transform: translateX(100vw);
+      top: 12px;
+      right: 12px;
+      display: flex;
+      transition: all 0.3s;
+    }
+    
+    // Active menu state
+    .header:global(.active) {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      
+      ul {
+        transform: translateY(0);
+        overflow-y: auto;
+      }
+      
+      .headerMenuLink {
+        color: #62677a;
+        font-size: 17px;
+        text-transform: capitalize;
+        padding: 28px 0;
+        justify-content: flex-start;
+        
+        &:after {
+          display: none;
+        }
+      }
+      
+      .btnMenu svg {
+        display: none;
+      }
+      
+      .searchBtn svg {
+        fill: #212121;
+      }
+      
+      .logo {
+        position: relative;
+        z-index: 9999;
+      }
+      
+      .closeMenu {
+        transform: translateX(0);
+      }
+    }
+    
+    // Menu list items for mobile
+    .headerMenu ul li {
+      margin-left: 0;
+      width: 88vw;
+      margin: 0 auto;
+      border-bottom: 1px dotted #c1c1c1;
+    }
+
+
+  }
+
+// Mobile arrow styles
+.mobileArrow {
+  display: none;
+  
+  @media only screen and (max-width: 768px) {
+    display: inline-block;
+    margin-left: auto;
+    width: 16px;
+    height: 16px;
+    filter: brightness(0) saturate(100%) invert(40%) sepia(8%) saturate(1200%) hue-rotate(201deg) brightness(95%) contrast(89%);
+  }
+}

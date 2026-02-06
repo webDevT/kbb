@@ -1,0 +1,95 @@
+@use "../../../../scss/variables" as *;
+@use "../../../../scss/mixins" as *;
+
+// RightToolItem styles
+.rightToolItem {
+  padding-bottom: 40px;
+  width: 100%;
+  max-width: 100%;
+  padding-left: 15px;
+  padding-right: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.rightToolItemTitle {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  flex-grow: 0;
+}
+
+.rightToolItemIcon {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rightToolItemLink {
+  font-size: 18px;
+  color: #1362a4;
+  font-weight: 700;
+  margin-top: auto;
+
+  &:hover {
+    color: #4eb4f8;
+  }
+}
+
+.rightToolItemsImg {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+}
+
+.rightToolItem p {
+  flex-grow: 1;
+  margin-bottom: 15px;
+  max-height: 120px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
+
+// Tablet styles
+@media only screen and (max-width: 992px) {
+  .rightToolItem {
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 0;
+  }
+
+  .rightToolItemsImg {
+    max-width: 100%;
+  }
+
+  .rightToolItemCenter {
+    transform: translateY(0);
+    padding-bottom: 30px;
+  }
+
+  .rightToolItem {
+    padding-bottom: 0;
+  }
+
+  .rightToolItemsImg {
+    margin-top: 30px;
+  }
+}
+
+// Mobile styles
+@media only screen and (max-width: 768px) {
+  .rightToolItemCenter {
+    transform: translateY(0);
+  }
+
+  .rightToolItemsImg {
+    max-width: 100%;
+  }
+  
+}

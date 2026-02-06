@@ -1,0 +1,70 @@
+.videoModal {
+  background: rgba(0, 0, 0, 0.94);
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  color: #fff !important;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  top: 0;
+  left: 0;
+}
+
+.closeModal {
+  width: 26px !important;
+  height: 26px !important;
+  max-width: 26px;
+  max-height: 26px;
+  cursor: pointer;
+  top: 5vw;
+  right: 5vw;
+  position: absolute;
+  transition: all 0.3s;
+  z-index: 100000;
+  object-fit: contain;
+  
+  &:hover {
+    transform: rotate(90deg);
+  }
+}
+
+.searchModalContent {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  width: 60vw;
+  max-width: 90%;
+}
+
+.fancyboxIframe {
+  width: 100%;
+  height: 34vw;
+  min-height: 300px;
+    border: none;
+  outline: none;
+  }
+
+.vimeoPlayer {
+  // Specific styles for Vimeo player if needed
+}
+
+// Mobile responsive
+@media only screen and (max-width: 768px) {
+  .searchModalContent {
+    width: 90vw;
+  }
+  
+  .fancyboxIframe {
+    height: 50vw;
+    min-height: 250px;
+  }
+  
+  .closeModal {
+    top: 20px;
+    right: 20px;
+  }
+}

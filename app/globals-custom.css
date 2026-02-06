@@ -1,0 +1,103 @@
+/* Global styles for static export compatibility */
+
+.customer-trust__items {
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+
+.customer-trust__item {
+  text-align: center;
+}
+
+.customer-trust__icon {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.customer-trust__item .h4 {
+  min-height: 85px;
+  margin-bottom: 20px;
+}
+
+.customer-trust__phone-img {
+  display: block;
+  margin: 0 auto;
+  width: 560px;
+  max-width: 100%;
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+
+.customer-trust__row {
+  padding-top: 30px;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.customer-trust.section {
+  padding: 80px 0;
+}
+
+.infoCards {
+  padding-bottom: 0;
+}
+
+.contentSection.content {
+  padding-top: 20px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .customer-trust p {
+    width: 100%;
+  }
+  
+  .customer-trust__item .h4 {
+    min-height: auto;
+  }
+  
+  .customer-trust__items {
+    padding-top: 40px;
+    padding-bottom: 0;
+  }
+  
+  .section {
+    padding: 60px 0;
+  }
+  
+  .customer-trust.section {
+    padding: 60px 0;
+  }
+  
+  .infoCards {
+    padding-top: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .customer-trust__items {
+    padding-top: 20px;
+  }
+  
+  .section {
+    padding: 40px 0;
+  }
+  
+  .customer-trust.section {
+    padding: 40px 0;
+  }
+  
+  .customer-trust .subtitle3 {
+    max-width: 720px;
+    margin: 0 auto;
+    margin-top: 15px;
+    margin-bottom: 30px;
+  }
+  
+  .vehicle-item .h4 {
+    min-height: 85px;
+    margin-bottom: 20px;
+  }
+}

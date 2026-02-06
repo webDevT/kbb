@@ -1,0 +1,19 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+// Testimonial styles - based on original customers styles
+.testimonial {
+  margin-bottom: 30px;
+}
+
+.testimonialQuote {
+  color: $blue;
+  font-size: 26px;
+  font-weight: 300;
+}
+
+.testimonialAuthor {
+  font-size: 14px;
+  color: #1c99ed;
+  margin-bottom: 30px;
+}

@@ -1,0 +1,93 @@
+@use "../scss/variables" as *;
+@use "../scss/mixins" as *;
+
+// Customers page styles - based on original globals.scss
+.customersContent {
+  padding: 50px 56px 0 0;
+  margin-bottom: 30px;
+}
+
+// Page background - matching original globals.scss
+.pageContentCustomers {
+  background: url("/man-on-phone-04.jpg");
+  background-position: bottom center;
+  background-repeat: no-repeat;
+}
+
+// Goal section - using original h3 styles
+.goalTitle {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.goalDescription {
+  font-size: 16px;
+  line-height: 1.5;
+  color: $main-text;
+  margin-bottom: 40px;
+}
+
+// Feedback section - using original medium-large-label styles
+.feedbackTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.feedbackDescription {
+  font-size: 16px;
+  line-height: 1.5;
+  color: $main-text;
+  margin-bottom: 30px;
+}
+
+// Testimonials styles moved to Testimonial component
+
+// Customers section
+.customersSectionTitle {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.customersSectionDescription {
+  font-size: 16px;
+  line-height: 1.5;
+  color: $main-text;
+  margin-bottom: 30px;
+}
+
+// Videos section - using original customers__videos styles
+.customersVideos {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; // Align videos to the left
+}
+
+// Video item styles moved to VideoItem component
+
+// Responsive design - based on original media queries
+@media only screen and (max-width: 992px) {
+  .pageContentCustomers {
+    background: none; // Remove background on screens below 992px
+  }
+  
+  .customersContent {
+    padding-right: 0; // Remove right padding on screens below 992px
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .pageContentCustomers {
+    background-position: bottom right 52%;
+    background-size: 350vw;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .pageContentCustomers {
+    background: rgba(0, 0, 0, 0);
+  }
+}

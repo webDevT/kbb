@@ -1,0 +1,26 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+// Video item styles - based on original customers styles
+.videoItem {
+  padding-top: 10px;
+  padding-bottom: 20px;
+}
+
+.videoTitle {
+  font-size: 14px;
+  color: #1c99ed;
+  margin-bottom: 10px;
+}
+
+.videoImage {
+  width: 300px;
+  cursor: pointer;
+  max-width: 100%;
+  border-radius: 8px;
+  display: block;
+  
+  &:hover {
+    filter: grayscale(100%);
+  }
+}

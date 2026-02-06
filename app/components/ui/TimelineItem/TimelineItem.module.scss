@@ -1,0 +1,43 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+.timelineItem {
+  text-align: center;
+}
+
+.year {
+  font-size: 46px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  
+  &--yellow {
+    color: #b1984d;
+  }
+  
+  &--blue {
+    color: #1362a4;
+  }
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  color: #333;
+  min-height: 85px;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #666;
+  margin: 0;
+}
+
+// Responsive styles
+@media (max-width: 768px) {
+  .title {
+    min-height: auto;
+  }
+}

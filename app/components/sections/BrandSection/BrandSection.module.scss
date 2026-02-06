@@ -1,0 +1,76 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+.brand {
+  background: url("/bkg-gas-pump-01.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 184px 0;
+  color: white;
+  text-align: center;
+  
+  h1, h2, h3, h4, h5, h6 {
+    color: white;
+  }
+}
+
+.brandContent {
+  padding-top: 100px;
+  width: 680px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.playVideoWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 25px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+.playVideoText {
+  padding-top: 15px;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+// Responsive styles
+@media (max-width: 992px) {
+  .brand {
+    padding: 120px 0;
+  }
+  
+  .brandContent {
+    padding-top: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brand {
+    padding: 80px 0;
+  }
+  
+  .brandContent {
+    padding-top: 60px;
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand {
+    padding: 60px 0;
+  }
+  
+  .brandContent {
+    padding-top: 40px;
+  }
+}

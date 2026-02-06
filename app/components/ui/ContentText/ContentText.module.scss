@@ -1,0 +1,10 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+.contentText {
+  // Base styles for content text
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+
+  // Inherit any additional styles from className prop
+}

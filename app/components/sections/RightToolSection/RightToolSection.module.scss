@@ -1,0 +1,149 @@
+@use "../../../scss/variables" as *;
+@use "../../../scss/mixins" as *;
+
+// Main container styles
+.rightToolSection {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.rightTool {
+  padding-top: 0;
+}
+
+// Text styles
+.sectionTitle {
+  font-size: 44px;
+  margin-bottom: 12px;
+  text-align: center;
+  font-weight: 700;
+  color: #282828;
+}
+
+.subtitle1 {
+  text-align: center;
+  color: #282828; // Using the correct main text color
+  font-weight: 300;
+  font-size: 32px;
+  line-height: 1.25;
+  padding-top: 6px;
+  padding-bottom: 16px;
+  margin: 0 20%;
+}
+
+.blackText {
+  color: #282828; // Using the correct main text color
+}
+
+// Image styles
+.rightToolImg {
+  margin: 20px auto;
+  display: block;
+  max-width: 100%;
+  width: 131px;
+  height: auto;
+}
+
+.rightToolItems {
+  text-align: center;
+  padding-top: 40px;
+  :global(.col-md-12) {
+    margin-top: 80px;
+  }
+
+  :global(.row) {
+    margin: 0;
+  }
+
+  :global(.col-lg-4) {
+    padding: 0 15px;
+    margin-bottom: 20px;
+  }
+}
+.rightToolImgContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 200px;
+}
+
+.rightToolItems img {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+
+// Tablet styles
+@media only screen and (max-width: 992px) {
+  .sectionTitle {
+    font-size: 42px;
+    padding: 0 22%;
+  }
+
+  .subtitle1 {
+    font-size: 22px;
+    padding-top: 0;
+    margin: 0;
+  }
+
+  .rightToolItems {
+    :global(.col-lg-4:first-child) {
+      order: 1;
+    }
+    :global(.col-lg-4:nth-child(4)) {
+      order: 2;
+    }
+    :global(.col-lg-4:nth-child(2)) {
+      order: 3;
+    }
+    :global(.col-lg-4:nth-child(5)) {
+      order: 4;
+    }
+    :global(.col-lg-4:nth-child(3)) {
+      order: 5;
+    }
+    :global(.col-lg-4:nth-child(6)) {
+      order: 6;
+    }
+  }
+
+  .rightToolImg {
+    width: 130px;
+    height: auto;
+  }
+}
+
+// Mobile styles
+@media only screen and (max-width: 768px) {
+  .sectionTitle {
+    font-size: 36px;
+    padding: 0 20px;
+  }
+
+  .subtitle1 {
+    font-size: 22px;
+    padding-top: 0;
+    margin: 0;
+  }
+
+  .rightToolItems {
+    padding-top: 0;
+    padding-bottom: 100px;
+
+    :global(.col-md-12) {
+      margin-top: 0;
+    }
+  }
+
+  .rightToolImg {
+    margin-bottom: 0;
+  }
+
+  .rightTool {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
